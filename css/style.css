@@ -1,0 +1,67 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fce4ec; /* Нежный розовый фон */
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 22px;
+  text-align: center;
+  margin: 0 0 20px 0;
+  color: #d81b60;
+}
+
+.reasons-list {
+  margin: 0 0 24px 0;
+  padding-left: 24px;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.reasons-list li {
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+.btn-next {
+  display: block;
+  text-align: center;
+  background-color: #d81b60;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 14px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.btn-next:hover {
+  background-color: #ad1457;
+}
